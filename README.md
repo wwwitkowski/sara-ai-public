@@ -24,11 +24,6 @@ Run the demonstrator tests with Node.js.
 node --test tests/*.test.mjs
 ```
 
-## GitHub Pages
-
-In GitHub, open **Settings → Pages**, choose **Deploy from a branch**, and select `main` and `/docs`. GitHub reports the public site URL after the first deployment. The site uses relative paths and works under `/sara-ai-public/`.
-
-
 ## Rights
 
 Sara AI belongs to Sara Labs sp. z o.o. The demos use independent educational code and invented examples. They illustrate concepts and produce no validated language or exam result. See the [rights and attribution notice](NOTICE.md).
